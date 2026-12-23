@@ -18,7 +18,8 @@ I started as a Flutter developer and now work full stack: apps, web, backend and
 - [x] Built a community of 300+ physiotherapists in the city
 - [x] Built our video-call module
 - [x] Launched the website, [patxhealth.com](https://www.patxhealth.com/)
-- [ ] AI product demo, first phase in progress
+- [x] AI product demo, first phase completed
+- [] AI product demo, second phase in progress
 
 ## Before this
 
