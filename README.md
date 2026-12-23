@@ -1,74 +1,43 @@
-<h1 align="center">Hi 👋, I'm Nandakrishnan U</h1>
-<h3 align="center">Self-Taught Flutter Developer | Passionate About Building Impactful Mobile Experiences</h3>
+# Hi, I'm Nandakrishnan U 👋
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=nandakrishnn&label=Profile%20views&color=0e75b6&style=flat-square" alt="nandakrishnn" /> 
-  <a href="https://github.com/nandakrishnn?tab=followers">
-    <img src="https://img.shields.io/github/followers/nandakrishnn?label=Followers&style=flat-square" alt="GitHub followers" />
-  </a>
-  <a href="mailto:unandakrishnan@gmail.com">
-    <img src="https://img.shields.io/badge/Email-%230D0D0D.svg?style=flat-square&logo=gmail&logoColor=white" alt="Email me" />
-  </a>
-</p>
+**Co-founder and CTO at [PatX](https://www.patxhealth.com/)** (PATX HEALTHCARE PVT LTD)
 
----
+I started as a Flutter developer and now work full stack: apps, web, backend and hosting. Right now I'm building AI-integrated physiotherapy that people can do from home, with a qualified physiotherapist overseeing every plan.
 
-### 👨‍💻 About Me
-- 🚀 **Flutter Developer** with a focus on creating user-friendly and scalable mobile applications.
-- 📚 Constantly learning and exploring **Flutter** and **Dart** to expand my technical expertise.
-- 🔍 Detail-oriented, with a passion for **problem-solving** and delivering high-quality code.
-- 🌍 Based in India, open to remote opportunities.
+## What I do as co-founder and CTO
 
----
+- **Technology:** manage the entire technology of the company
+- **Ideation:** decide what we build, and why
+- **Research:** study how AI can guide movement and support physiotherapists
+- **Execution:** build it, ship it, host it and keep it running
+- **Team:** work with our AI engineer on the first phase of our main product demo
 
-### 🛠️ Languages & Tools
-<p align="center">
-  <a href="https://flutter.dev" target="_blank"><img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="Flutter" width="40" height="40"/></a>
-  <a href="https://dart.dev" target="_blank"><img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="Dart" width="40" height="40"/></a>
-  <a href="https://firebase.google.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="Firebase" width="40" height="40"/></a>
-  <a href="https://git-scm.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" height="40"/></a>
-  <a href="https://postman.com" target="_blank"><img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="40" height="40"/></a>
-  <a href="https://www.linux.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/></a>
-  <a href="https://sqlite.org/" target="_blank"><img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="40" height="40"/></a>
-</p>
+## PatX so far
 
----
+- [x] Delivered home physiotherapy for 2 months across Bengaluru, to understand the problems first-hand
+- [x] Built a community of 300+ physiotherapists in the city
+- [x] Built our video-call module
+- [x] Launched the website, [patxhealth.com](https://www.patxhealth.com/)
+- [ ] AI product demo, first phase in progress
 
-### 🌟 Most Recent Project
-- **[LactoMate](https://github.com/nandakrishnn/LactoMate)**: A Flutter-based application designed for efficient shop management and route assignment. This project integrates Mapbox to provide drivers with real-time route visualization, optimizing delivery routes and enhancing user experience.
-  - **Features**: Multi-shop selection, dynamic map routing, Firebase integration for real-time data handling.
-  - **Tools Used**: Flutter, Firebase, Mapbox, Git.
-  - **Challenges Overcome**: Integrated Firebase backend with Mapbox for responsive data visualization, handled complex routing logic, and optimized UI for a professional look.
+## Before this
 
----
+**Flutter Developer, First Economy, Mumbai** (2 years)
 
-### 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nandakrishnn&show_icons=true&theme=tokyonight&hide_border=true" width="48%"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=nandakrishnn&theme=tokyonight&hide_border=true" width="48%"/>
-</p>
+- Built the Mahindra Manulife Mutual Fund app from scratch and took it to production
+- Live on [Google Play](https://play.google.com/store/apps/details?id=com.mahindra.mfundinvestorapp) with 100K+ downloads, and on the [App Store](https://apps.apple.com/app/id1512772146)
+- Worked on several other core client projects
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nandakrishnn&layout=compact&theme=tokyonight&hide_border=true" width="48%"/>
-</p>
+## Projects
 
----
+- **[LactoMate](https://github.com/nandakrishnn/LactoMate):** dairy delivery with live driver routes. `Flutter` `Bloc` `Firebase` `Mapbox`
+- **[MetroGenius](https://github.com/nandakrishnn/Metro_Genius_Flutter):** home services app, with a separate [admin app](https://github.com/nandakrishnn/Admin_MetroGenius). `Flutter` `Bloc` `Firebase`
+- **[Relm](https://github.com/nandakrishnn/Relm):** audiobooks and meditation music. `Flutter` `Firebase` `Hive`
 
-### 🤝 Let's Connect!
-<p align="center">
-  <a href="https://www.linkedin.com/in/nandakrishnan-u-773309257/" target="blank">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://instagram.com/nanda.krishnn" target="blank">
-    <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="mailto:unandakrishnan@gmail.com" target="blank">
-    <img src="https://img.shields.io/badge/Email-%230D0D0D.svg?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+## Tools
 
----
+`Flutter` `Dart` `Bloc` `GetX` `Firebase` `SQLite` `Hive` `Mapbox` `REST APIs` `Git` `Postman` `Linux`
 
-<p align="center">
-  <em>Passionate about coding, technology, and continuous learning to build efficient, impactful applications.</em>
-</p>
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/nandakrishnan-u-773309257/) · [unandakrishnan@gmail.com](mailto:unandakrishnan@gmail.com)
