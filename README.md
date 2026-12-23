@@ -19,7 +19,7 @@ I started as a Flutter developer and now work full stack: apps, web, backend and
 - [x] Built our video-call module
 - [x] Launched the website, [patxhealth.com](https://www.patxhealth.com/)
 - [x] AI product demo, first phase completed
-- [] AI product demo, second phase in progress
+- [ ] AI product demo, second phase in progress
 
 ## Before this
 
